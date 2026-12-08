@@ -1,0 +1,315 @@
+What is your name?	Jak se jmenujete? (jméno a příjmení)
+When were you born?	Kdy jste se narodil(a)? (věk = age)
+What year were you born?	Můžete mi říct ročník svého narození? (ročník narození = birth year)
+Where do you live?	Kde bydlíte? (bydliště = residence)
+Are you married?	Jste ženatý (vdaná)? (ženatý (m.) / vdaná (f.))
+What do you do? What is your occupation?	Co děláte? Jaké máte zaměstnání?
+Why were you admitted to hospital?	Proč vás přijali do nemocnice? (důvod přijetí)
+Why did you come to hospital?	Proč jste přišel (přišla) do nemocnice?
+Does anything hurt right now?	Bolí vás momentálně něco?
+Does / did anything hurt you?	Bolí / bolelo vás něco?
+Do you have any pains?	Máte nějaké bolesti? (bolesti (acc. pl.))
+When did it hurt last?	Kdy to bolelo naposledy?
+When & how did the pain / your problems start?	Kdy a jak ta bolest začala? / Kdy a jak začaly vaše potíže?
+When did the pain come for the first time?	Kdy přišla ta bolest poprvé?
+Did the pain start suddenly or gradually?	Začala (Přišla) ta bolest náhle nebo postupně? / Začalo to bolet náhle nebo postupně?
+How long (since when) have you had the pain?	Jak dlouho (od kdy) vás to bolí? / Jak dlouho ta bolest trvá?
+How often does it hurt? Constantly or only sometimes?	Jak často vás to bolí? Pořád nebo jenom někdy?
+Does the pain change during the day?	Mění se ta bolest během dne? (během + genitive)
+Does the pain wake you up at night?	Budí vás ta bolest v noci?
+Do you wake up often?	Budíte se často?
+Where does it hurt? Show me where it hurts.	Kde vás to bolí? Ukažte mi, kde to bolí.
+Does the pain radiate anywhere? Where?	Šíří se ta bolest někam? Kam?
+What is the pain like? Is it sharp, dull, burning, squeezing?	Jaká je ta bolest? Je ostrá, tupá, pálivá, svíravá?
+Can you describe the pain?	Můžete (mi) popsat tu bolest? / Můžete ji popsat? (tu bolest (acc. f.))
+Is the pain severe? Does it hurt a lot?	Je ta bolest silná? Bolí vás to moc?
+Is it as painful as yesterday?	Je to tak bolestivé jako včera?
+Does it hurt more now?	Bolí vás to teď víc?
+Do you have a burning pain in the chest?	Máte pálivou bolest na hrudníku? (na + locative)
+What caused / causes the pain? Does anything bring the pain on?	Co způsobilo / způsobuje tu bolest? / Způsobuje (Vyvolává) něco tu bolest?
+Does anything make the pain better / relieve the pain?	Zlepšuje / Zmírňuje něco tu bolest? / Po čem je ta bolest lepší?
+Does anything make the pain worse / aggravate the pain?	Zhoršuje něco tu bolest? / Po čem je ta bolest horší?
+Does it hurt at rest or during exertion?	Bolí / bolelo to v klidu nebo při námaze? / Zhoršuje se ta bolest v klidu nebo při námaze? (v klidu, při námaze (locative))
+Does it hurt before or after a meal? / Does it have any association with food?	Bolí to před jídlem nebo po jídle? / Souvisí to nějak s jídlem? (před + instr., po + loc., s + instr.)
+Does it hurt when you inhale?	Bolí to, když se nadechnete? / Bolí vás to při nádechu?
+Did anything similar happen to you in the past / before?	Stalo se vám něco podobného v minulosti? / Stalo se vám to někdy předtím?
+Do you have any other problems?	Máte nějaké jiné potíže?
+Do you feel tired often?	Cítíte se často unavený / unavená? (cítit se + nom. adj.)
+Do you feel fatigue all day?	Cítíte únavu celý den? (cítit + acc. noun)
+How long have you been weak?	Jak dlouho jste slabý / slabá?
+Do you feel weakness when walking?	Cítíte slabost při chůzi? (cítit + acc.; při + loc.)
+Have you been sleeping well lately? Do you have sleeping problems?	Spíte / spal(a) jste dobře v poslední době? / Máte nějaké potíže se spaním?
+How long have you been suffering from insomnia?	Jak dlouho trpíte nespavostí? (trpět + instrumental)
+How many days have you had a high fever?	Kolik dní máte vysokou horečku? (vysokou horečku (acc. f.))
+Do you have fever / a temperature? What is your temperature?	Máte horečku? / Máte teplotu? / Jaká je vaše teplota?
+Do you have appetite? Is your appetite normal?	Máte chuť k jídlu?
+How long have you suffered from loss of appetite?	Jak dlouho trpíte nechutenstvím? (trpět + instrumental)
+When did you lose your appetite?	Kdy jste ztratil(a) chuť (k jídlu)?
+Did you eat anything before the pain started? / What did you eat before the pain?	Jedl jste něco před bolestí? / Co jste jedl před bolestí? (před + instrumental)
+Did you eat anything this morning / yesterday?	Jedl/a jste něco dnes ráno / včera?
+How much water did you drink today?	Kolik vody jste dnes vypil/vypila? (kolik + genitive (vody))
+Have you lost / gained weight lately? Why are you losing weight?	Zhubl(a) jste / Tloustnete v poslední době? Víte, proč hubnete / jste zhubl(a)? (O kolik kilogramů jste zhubnul/a?)
+Do you have nausea? Do you feel nausea after food?	Je vám nevolno (špatně od žaludku)? / Cítíte nevolnost po jídle?
+Does the nausea often last for a few hours?	Trvá nevolnost často několik hodin?
+How many times did you vomit? Did you vomit before or after food?	Kolikrát jste zvracel(a)? Zvracíte / zvracel(a) jste po jídle nebo před jídlem?
+Do you have heartburn?	Pálí vás žáha? / Máte pálení žáhy?
+Is your stool normal? Do you have regular bowel movements?	Máte normální stolici? Chodíte pravidelně na stolici?
+Do you have diarrhea?	Máte průjem?
+Is there blood or mucus in your stool?	Je ve stolici krev nebo hlen? / Máte ve stolici krev nebo hlen? (ve stolici (locative))
+Do you have any problems with urination?	Máte nějaké potíže s močením? (s + instrumental)
+Do you have dizziness? How often?	Máte závratě? Jak často máte závratě?
+Does / did your head spin?	Točí se (motá se) / točila se (motala se) vám hlava?
+Do you cough recently / all the time / sometimes / at night?	Kašlete v poslední době? / Kašlete pořád nebo jenom někdy / v noci?
+What kind is your cough? Wet or dry?	Jaký je ten kašel? Vlhký kašel nebo suchý kašel? (Máte suchý kašel?)
+Do you cough up blood or phlegm?	Vykašláváte / kašlete krev nebo hlen?
+Do you have shortness of breath (dyspnea)? How long?	Jste dušný / dušná? Jak dlouho máte dušnost?
+Do you have shortness of breath at rest / walking uphill?	Máte dušnost v klidu / při chůzi do schodů?
+Do you have palpitations?	Buší / bušilo vám srdce? (bušení srdce = palpitations)
+Do you have swollen legs / swellings of the ankle or foot?	Máte oteklé nohy? / Máte otok(y) nohou / kotníků? (oteklé nohy (acc pl); otok nohy (gen sg); otoky nohou (gen pl))
+Do your hands swell? How often do you have those swellings?	Otékají / Otekly vám ruce? Jak často máte ty otoky? (otékat (imp.) / otéct (perf.))
+Do you sweat only at night? Did you sweat more yesterday than usual?	Potíte se / potil(a) jste se jenom v noci? Potil(a) jste se včera víc než obvykle?
+Is the sweat cold or hot?	Je ten pot studený nebo horký?
+Do you have nosebleeds? (Does blood run from your nose?)	Teče / Tekla vám krev z nosu? / Krvácíte často z nosu? (téct (teču, tekl); z + genitive (z nosu))
+When did the bleeding start? How long have you been bleeding? Is it heavy?	Kdy začalo krvácení? Jak dlouho krvácíte / jste krvácel(a)? Máte silné krvácení?
+Does your hair fall out?	Padají vám vlasy?
+Do your hands shake? How long?	Třesou se vám ruce? Jak dlouho se vám třesou ruce?
+Have you fainted / been unconscious recently?	Byl jste v bezvědomí v poslední době?
+Do you take any medication / painkillers?	Berete nějaké léky? / Bral jste nějaké léky proti bolesti? (Vzal jste si nějaký lék proti bolesti?)
+What is the medication called? What dose and how many times a day?	Jak se jmenují ty léky? Kolikrát denně je berete? Jakou dávku berete?
+Do you have any allergies? What are you allergic to?	Máte nějakou alergii (nějaké alergie)? Na co jste alergický/á?
+Are you allergic to medication, contrast media, food, dust, pollen, animals, insect stings?	Jste alergický na nějaké léky, kontrastní látky, potraviny, prach, pyl, zvířata, bodnutí hmyzem?
+How does the allergy manifest? Rash, swelling, hay fever, nausea?	Jak se ta alergie projevuje? Máte vyrážku, otok, sennou rýmu, nevolnost? (senná rýma = hay fever)
+Have you ever had an anaphylactic shock?	Měl(a) jste někdy anafylaktický šok?
+Do you smoke? How many cigarettes a day? How long?	Kouříte? Kolik cigaret denně? Jak dlouho kouříte?
+Does your wife smoke also? Does someone in your house smoke?	Kouří vaše manželka také? Kouří někdo u vás doma?
+Did you smoke in the past? Have you tried giving up? When & why did you stop?	Kouřil jste v minulosti? Zkoušel jste přestat? Kdy a proč jste přestal kouřit?
+Do you drink alcohol? What kind (beer, wine, spirits)? How much per week?	Pijete alkohol? Jaký alkohol? Pivo, víno nebo tvrdý alkohol? Kolik alkoholu pijete za týden?
+Have you ever taken any illicit drugs?	Bral(a) jste někdy drogy?
+Do you exercise / do any sports?	Cvičíte? Děláte nějaký sport?
+Do you eat regularly? How many times a day do you eat?	Jíte pravidelně? Kolikrát denně jíte?
+Did you have common childhood illnesses?	Měl(a) jste běžné dětské nemoci?
+Have you had chickenpox, mumps, measles, rubella, scarlet fever, diphtheria, rheumatic fever, recurrent tonsillitis?	Měl(a) jste plané neštovice, příušnice, spalničky, zarděnky, spálu, záškrt, revmatickou horečku, časté angíny?
+Did you have the flu recently?	Měl jste nedávno chřipku?
+Have you had headaches before?	Měl jste předtím bolesti hlavy?
+What adult illnesses have you had?	Jaké nemoci v dospělosti jste měl?
+Have you had a heart attack, stroke, embolism, thrombosis, cancer, stomach/intestine/kidney/neuro/psych disease?	Měl(a) jste srdeční infarkt, mrtvici, embolii, trombózu, rakovinu, onemocnění žaludku a střev, ledvin, neurologické a psychiatrické onemocnění?
+Are you currently under medical treatment?	Léčíte se v současnosti na nějakou nemoc?
+Do you suffer from diabetes, hypertension, high cholesterol, ischemic heart disease, asthma, gallbladder problems?	Máte cukrovku, vysoký tlak, vysoký cholesterol, ischemickou chorobu srdeční, astma, potíže se žlučníkem?
+Have you ever been hospitalized? When? How long? Why?	Byl jste někdy hospitalizován? Kdy? Jak dlouho? Proč?
+Have you undergone any operations? What type? When? Any after-effects?	Podstoupil(a) jste nějaké operace? Jaké? Kdy? Máte nějaké následky?
+Have you had any injuries? What type? When? Any after-effects?	Měl(a) jste nějaké úrazy? Jaké? Kdy? Máte nějaké následky?
+Are you vaccinated against tetanus, TB, polio, hepatitis B, meningitis?	Máte očkování proti tetanu, tuberkulóze, dětské obrně, hepatitidě B, meningitidě? (proti + dative)
+Does anyone in your family have diseases like diabetes, hypertension, cancer, or embolism?	Má někdo ve vaší rodině nemoci jako cukrovku, hypertenzi (vysoký krevní tlak), rakovinu nebo embolii?
+Are your parents alive and well? Are they under medical treatment?	Žijou (Žijí) vaši rodiče? Jsou zdraví? Léčí se v současnosti na nějakou nemoc?
+Is your father alive? Are your sisters alive? Is your daughter healthy?	Žije váš otec / tatínek? Žijou vaše sestry? Je vaše dcera zdravá?
+What did your parents / father / brother die of?	Na co zemřeli vaši rodiče / váš otec / váš bratr?
+At what age did your parents / father / sister die?	V kolika letech zemřeli vaši rodiče / váš otec / vaše sestra?
+When was your mother born?	Kdy se narodila vaše matka / maminka?
+Do you have any siblings? Are they well?	Máte sourozence? Jsou zdraví?
+Did anyone in your family have a serious illness / thyroid problems?	Měl někdo ve vaší rodině nějakou vážnou nemoc / potíže se štítnou žlázou?
+Can I ask you a few questions about your family / job?	Můžu se vás zeptat na pár otázek o vaší rodině / o vaší práci?
+Do you live in a house or a flat? What kind? Do you live alone? Who takes care of you?	Bydlíte v domě nebo v bytě? V jakém domě bydlíte? Žijete sám (sama)? Kdo se o vás stará?
+Do you have problems at work? Is your job stressful / manual / sedentary? Financial problems?	Máte nějaké problémy v práci? Je vaše práce stresující? Máte manuální nebo sedavé zaměstnání? Máte finanční problémy?
+Are you retired? How long? Old-age or disability pension?	Jste v důchodu? Jak dlouho jste v důchodu? Máte starobní nebo invalidní důchod?
+Did you ever think about committing suicide?	Myslel jste někdy na sebevraždu? (sebevražda = suicide)
+How many childbirths did you have and when?	Kolikrát jste rodila a kdy? / Kolik porodů jste měla?
+Have you ever been pregnant?	Byla jste někdy těhotná?
+Did you have an abortion or miscarriage?	Měla jste interrupci nebo spontánní potrat? / Měla jste nějaké potraty? (interrupce = abortion; spontánní potrat = miscarriage)
+Have you ever had an ectopic pregnancy?	Měla jste někdy mimoděložní těhotenství?
+Do you take contraceptives? Which?	Berete / Užíváte nějakou antikoncepci? Jakou?
+If anything hurts, tell me.	Kdyby vás něco bolelo, řekněte mi to. (Video script: Intro)
+Come here. / Come in.	Pojďte sem. (Pojď sem.) / Pojďte dál.
+Sit down. / Sit down here (on the chair).	Posaďte se. / Sedněte si sem (tady na židli).
+Lie down. / Lie down on your back.	Položte se. / Lehněte si na záda.
+Lie down on your right / left side.	Lehněte si na pravý / levý bok.
+Strip to your underwear / to the waist.	Svlékněte se do spodního prádla / do půl těla.
+Take off the gown, down to the waist, so I can see your chest.	Sundejte si anděla, do pasu, abych viděla hrudník. (anděl = hospital gown (Video script))
+Do you want me to cover you? Are you cold?	Chcete, abych vás zakryla? Je vám zima? (Video script)
+Take off your shirt / glasses / shoes / trousers / jacket.	Sundejte si tričko / brýle / boty / kalhoty / bundu. (Můžete si sundat ...) (Vezměte si brýle = Put on your glasses)
+Put on the pyjamas.	Oblékněte si pyžamo.
+You can get dressed, but don't tie the gown yet. I need to examine your back.	Můžete se obléct, ale anděla ještě nezavazujte. Musím vám vyšetřit záda. (Video script)
+You can tie the gown. Do you want help with that?	Můžete si zavázat anděla. Budete s tím chtít pomoct? (Video script)
+Roll up your sleeve (pyjama).	Vyhrňte si rukáv (pyžamo).
+Relax (release) your abdomen (abdominal muscles).	Uvolněte břicho (svaly na břichu).
+Swallow, please.	Polkněte, prosím. (Polkni.) (polknout (perf.) / polykat (imp.))
+Open / close your mouth.	Otevřete / zavřete ústa.
+Open your mouth. Lift your tongue to the roof of your mouth.	Otevřete ústa. Zvedněte jazyk k patru. (patro = roof of mouth (Video script))
+Show me your tongue. / Put out your tongue.	Ukažte mi jazyk. / Vyplázněte jazyk.
+Smile, please.	Usmějte se, prosím.
+Look at me. Pull down your lower eyelids.	Podívejte se na mě. Stáhněte si dolní víčka. (dolní víčka = lower eyelids (Video script))
+Cover your left / right eye / both eyes.	Zakryjte si levé oko / pravé oko / obě oči.
+Turn (rotate) your head to the right / left.	Otočte (Dejte) hlavu doprava / doleva. / Otočte hlavu na levou stranu.
+Tilt your head backward / to the right, now left.	Zakloňte hlavu. / Ukloňte hlavu doprava, teď doleva.
+Put your hands in my palms and turn them over.	Dejte svoje ruce do mých dlaní a otočte. (Video script: Hands)
+Stretch your arms out, bring your hands together, make a little heart.	Předpažte a přitáhněte ruce k sobě. Udělejte srdíčko. (Video script: Hands (clubbing test))
+Put your hands in your lap.	Položte ruce do klína. (klín = lap (Video script))
+Move your arms a little away from your body.	Dejte ruce trošku od těla. (Video script: Chest/axilla)
+Raise your hands above your head. / Can you raise your hands?	Zvedněte obě ruce nad hlavu. / Dejte ruce nahoru. / Můžete zvednout ruce?
+Lean forward.	Předkloňte se.
+Hunch over and cross your arms over your chest.	Nahrbte se a překřižte ruce na hrudníku. (Video script: Back)
+Stretch your arms forward.	Předpažte.
+Bend your left knee / knees.	Pokrčte (Ohněte) levé koleno / kolena.
+Stretch your legs.	Natáhněte si nohy.
+Pull your knees to your chest.	Přitáhněte si kolena k hrudníku.
+Clench your fist.	Sevřete ruku v pěst.
+Try to stand.	Zkuste se postavit (na nohy).
+Take a deep breath (and breathe out). Once more.	Zhluboka se nadechněte (a vydechněte). A ještě jednou. (Video script)
+Breathe deeply through your open mouth.	Zhluboka dýchejte otevřenými ústy. (otevřenými ústy (instrumental) — Video script)
+Hold your breath. Don't breathe.	Zadržte dech, nedýchejte.
+Breathe according to my instructions.	Dýchejte podle mých instrukcí. (podle + genitive)
+Every time I put the stethoscope on, say the word 'Brno' out loud.	Pokaždé, když položím fonendoskop, řekněte nahlas slovo „Brno“. (Video script)
+Say Brno again when I put my hands on you.	Znovu řekněte Brno, když na vás položím ruce. (Video script)
+Show me please where exactly it hurts.	Ukažte mi prosím, kde přesně to bolí.
+Now I'll touch your neck.	Teď se vás dotknu na krku. (dotknout se + genitive (Video script))
+I will take your pulse.	Změřím tepovou frekvenci. (Video script)
+I'll put my hands on your chest.	Položím vám ruce na hrudník. (Video script)
+Now I'll check the lymph nodes in your armpits (and above the collarbones).	Teď vám vyšetřím uzliny v podpaží (a tady nad klíčky). (podpaží = armpits; klíčky = collarbones (Video script))
+I'll tap on you a bit. And from the sides.	Trošku na vás poklepu. A ještě ze stran. (Video script)
+Now I'll listen with the stethoscope.	Teď si vás poslechnu fonendoskopem. (fonendoskopem (instrumental) — Video script)
+I will check your feet now. / Can I examine your right ear?	Teď vám vyšetřím nohy. / Můžu vám vyšetřit pravé ucho?
+Can I listen to your lungs? / Can I palpate your neck / left leg?	Můžu si poslechnout vaše plíce? / Můžu vám pohmatat krk / levou nohu?
+Do you have any questions for me? Do you feel well?	Máte na mě nějaké otázky? Cítíte se dobře? (Video script: End)
+Thank you very much for your cooperation. Goodbye.	Děkuji vám moc za ochotnou spolupráci. Na shledanou. (Video script: End)
+The cough stopped 2 days ago.	Kašel přestal před dvěma dny. (před + instrumental)
+Last year I fractured (broke) my right arm.	Loni jsem si zlomil/a pravou ruku.
+I noticed that there was mucus in the stools.	Všiml jsem si, že ve stolici byl hlen. (Všiml jsem si, že jsem měl ve stolici hlen.) (všimnout si + gen.)
+Not long ago (Recently) I had an operation of the appendix.	Nedávno jsem měl/a operaci slepého střeva. (Nedávno jsem byl/a na operaci slepého střeva.)
+I had a gallbladder operation.	Měla jsem operaci žlučníku.
+At the age of 80, they took my tonsils out.	V osmdesáti letech mi vzali krční mandle.
+I often had tonsillitis, at the age of 16 I had my tonsils taken out.	Měla jsem často angínu, v 16 letech mi vzali krční mandle.
+I don't have appetite because my stomach constantly bothers me.	Nemám chuť k jídlu, protože se mi pořád zvedá žaludek.
+I have heartburn. / I often have heartburn.	Pálí mě žáha. / Mám pálení žáhy. / Často mě pálí žáha.
+My head spins. / I feel dizzy.	Točí se mi hlava. / Motá se mi hlava. / Mám závratě.
+I feel sick (for the whole day).	Je mi (celý den) špatně. / Cítím se na zvracení celý den.
+I can't clench my fist.	Nemůžu sevřít ruku v pěst.
+I cannot stand on my feet.	Nemůžu se postavit na nohy.
+My hair is falling out.	Padají mi vlasy.
+I have a tremor in my hands / My hands shake.	Třesou se mi ruce.
+I have enlarged / swollen lymph nodes in the groin.	Mám zvětšené (oteklé) uzliny v tříslech.
+I have put on weight.	Přibrala jsem na váze.
+Yes, I have warm reddish joints.	Ano, mám teplé a zarudlé klouby.
+I think my head hurts during menstruation / is related to menstruation.	Myslím, že moje bolesti hlavy souvisí s menstruací. (Myslím, že mě bolí hlava při menstruaci.)
+I have bruises on the whole body. / Bruise on thigh.	Mám modřiny po celém těle. / Modřina na stehně.
+Five years ago, I had a spine injury.	Před pěti lety jsem měl/a úraz páteře.
+It hurts me when I stand.	Bolí mě to, když stojím.
+I have pain when I inhale.	Bolí mě při nádechu. / Bolí mě, když se nadechnu. / Mám bolesti při nádechu.
+I don't know what caused your pain.	Nevím, co způsobilo vaši bolest.
+Except the embolism I had no other health problems.	Kromě embolie jsem neměl/neměla jiné potíže. (kromě + genitive)
+In my childhood, I had chickenpox.	V dětství jsem měl/měla neštovice.
+I stopped smoking because last year I had a stroke.	Přestal/a jsem kouřit, protože jsem vloni měl/měla mrtvici.
+My grandfather had a heart defect, but I don't know which.	Můj dědeček měl srdeční vadu, ale nevím, jakou.
+Yes, I can manage it myself, thank you.	Ano, zvládnu to sám, děkuju. (Video script: End)
+We are foreign students. We have been studying medicine for 3 years.	My jsme zahraniční studenti. Studujeme medicínu třetí rok.
+Excuse me, I don't speak / understand Czech very well.	Promiňte, nemluvím / nerozumím moc dobře česky.
+Please speak more slowly, I didn't understand you.	Prosím, mluvte pomaleji, nerozuměl jsem vám.
+I don't know what that word means. Can you say it differently?	Nevím, co znamená to slovo. Můžete to říct jinak?
+Can I ask about your health problems?	Můžu se zeptat na vaše zdravotní problémy?
+Can I ask you a few questions?	Můžu vám položit / dát několik otázek?
+How are you doing?	Jak se vám daří?
+Do you feel worse than yesterday?	Cítíte se hůř než včera?
+I will examine you to find out why you have these problems.	Vyšetřím vás, abych zjistil, proč máte ty potíže.
+Please lie down here, I will examine your abdomen.	Prosím, lehněte si sem, vyšetřím vám břicho.
+Can you show / tell me where it hurts.	Můžete mi ukázat / říct, kde to bolí.
+Don't worry, it will be a bit unpleasant, but it won't take very long.	Nebojte se, bude to trochu nepříjemné, ale nebude to trvat moc dlouho.
+Unfortunately you will have to go for another examination.	Bohužel budete muset jít na další vyšetření.
+You don't need to be afraid, everything is / will be fine.	Nemusíte mít strach, všechno je / bude v pořádku.
+I think it is nothing serious.	Myslím, že to není nic vážného.
+Mrs. Suchá, I hope you get well soon.	Paní Suchá, doufám, že se brzy uzdravíte.
+I found out that the patient had an enlarged liver.	Zjistila jsem, že pacient měl zvětšená játra. (Na interně)
+Palpation (exam method using touch)	Pohmat (palpace) – vyšetřovací metoda, která používá hmat.
+Auscultation (listening to sounds of organs)	Poslech (auskultace) – posloucháme zvuky některých orgánů.
+Percussion (tapping on parts of the patient's body)	Poklep (perkuse) – klepeme na části těla pacienta.
+Inspection (examining the patient visually)	Pohled (inspekce) – vyšetření pacienta zrakem.
+Urinary bladder	močový měchýř (m.)
+Uterus	děloha (f.)
+Large intestine	tlusté střevo
+Small intestine	tenké střevo
+Ovary / Ovaries	vaječník (m.) / vaječníky (pl.)
+Kidney / Kidneys	ledvina / ledviny (pl.)
+Liver	játra (pl.)
+Gall bladder	žlučník (m.)
+Pancreas	slinivka břišní
+Skin	kůže / pokožka
+Jaundice / Jaundiced	žloutenka / žlutý
+Gallstone / Gallstones	žlučový kámen / žlučníkové kameny
+in spring	na jaře (na + locative (jaro → na jaře))
+in summer	v létě (v + locative (léto → v létě))
+in autumn	na podzim (na + accusative (podzim → na podzim))
+in winter	v zimě (v + locative (zima → v zimě))
+January / in January	leden / v lednu (v + locative)
+February / in February	únor / v únoru (v + locative)
+March / in March	březen / v březnu (v + locative)
+April / in April	duben / v dubnu (v + locative)
+May / in May	květen / v květnu (v + locative)
+June / in June	červen / v červnu (v + locative)
+July / in July	červenec / v červenci (v + locative)
+August / in August	srpen / v srpnu (v + locative)
+September / in September	září / v září (v + locative (neuter -í stays -í))
+October / in October	říjen / v říjnu (v + locative)
+November / in November	listopad / v listopadu (v + locative)
+December / in December	prosinec / v prosinci (v + locative (soft -ec → -ci))
+at 1 o'clock / at 2 o'clock / at 5 o'clock	v jednu hodinu / ve dvě hodiny / v pět hodin (v + acc (1–4) vs genitive plural (5+))
+on Saturday / on Sunday	v sobotu / v neděli (v + accusative)
+Tuesday / on Tuesday	úterý / v úterý (v + accusative)
+over the weekend / during the break / during the holidays	o víkendu / o přestávce / o prázdninách (o + locative)
+in one hour / in 2 hours / in 5 hours	za jednu hodinu / za dvě hodiny / za pět hodin (za + accusative (gen. pl. for 5+))
+in one week (month, year)	za týden (za měsíc, za rok) (za + accusative)
+in two weeks (months, years) / in a while	za dva týdny (měsíce, roky) / za chvíli (za + accusative)
+an hour ago / a week ago / a month ago / a year ago	před hodinou / před týdnem / před měsícem / před rokem (před + instrumental)
+2 / 3 / 4 / 5 years ago	před dvěma lety (roky) / před třemi lety / před čtyřmi lety / před pěti lety (před + instrumental)
+2 days (weeks, months, hours, minutes) ago	před dvěma dny (týdny, měsíci, hodinami, minutami) (před + instrumental)
+in the morning / before noon / at noon / in the afternoon	ráno / dopoledne / v poledne / odpoledne
+in the evening / at night / at midnight / during the day	večer / v noci / o půlnoci / ve dne (během dne)
+today / this morning, afternoon, evening / tonight	dnes (dneska) / dnes ráno, odpoledne, večer / dnes v noci, dnes večer
+this year (week, month)	tento rok (týden, měsíc) / letos (this year)
+this Friday / this Saturday / this Monday	tento pátek / tuto sobotu / toto pondělí
+now / at present, currently	teď, nyní / v současnosti, v současné době
+last year (week, month) / last Saturday (Sunday)	minulý rok (týden, měsíc) / minulou sobotu (neděli) (loni / vloni = last year)
+last time / in the past	minule / v minulosti
+yesterday / the day before yesterday	včera / předevčírem
+a long time ago / recently	dávno / nedávno
+(for the) first time / (for the) last time	poprvé / naposledy
+tomorrow / the day after tomorrow	zítra / pozítří
+next year (week, month) / next Saturday (Sunday) / next time	příští rok (týden, měsíc) / příští sobotu (neděli) / příště
+immediately, at once / suddenly / gradually	hned / náhle, najednou / postupně
+soon, early / late / in time	brzy (brzo) / pozdě / včas
+from Wednesday till Sunday / from six till seven	od středy do neděle / od šesti do sedmi (od + genitive – do + genitive)
+since (from) yesterday / since (from) tomorrow	od včerejška / od zítřka (od + genitive)
+for 1 hour / for 2 hours / for 2 days (weeks, months, years)	jednu hodinu / dvě hodiny / dva dny (týdny, měsíce, roky) (accusative of duration)
+the whole day (the whole Saturday) / all the time / for a while	celý den (celou sobotu) / pořád / chvíli
+every hour (Saturday, Sunday) / every day (week, month, year)	každou hodinu (sobotu, neděli) / každý den (týden, měsíc, rok) (accusative)
+every time, always / always	pokaždé / vždycky (vždy)
+once a day (week, month, year)	jednou za den (týden, měsíc, rok)
+twice (three times, four times) per hour	dvakrát (třikrát, čtyřikrát) za hodinu
+many times / frequently, many times / often / mostly	mockrát (mnohokrát) / mnohdy / často / většinou
+sometimes, ever / never / regularly	někdy / nikdy / pravidelně
+from time to time / occasionally / rarely, hardly ever	občas / příležitostně / málokdy (zřídka)
+ACCUSATIVE triggers in medical Czech (direct object & duration)	cítit + acc (cítím únavu), mít + acc (mám vysokou horečku), v + day/time (v sobotu, v jednu hodinu), za + time (za týden), duration (celý den, dva dny) (Fem -a → -u (horečka → horečku), -e → -i (bolest/stolice → stolici))
+LOCATIVE triggers in medical Czech (static place / time / topic)	v + place/month/state (v klidu, v lednu, v bezvědomí, ve stolici), na + body part (na hrudníku, na jaře), při + activity (při chůzi), po + after (po jídle, po operaci), o + time (o víkendu) (Never used without a preposition! Masc/Neut often -u/-e/-ě; Fem -e/-i)
+GENITIVE triggers in medical Czech (from, without, during, quantity, negation)	od–do (od středy do neděle), z (z nosu), kromě (kromě embolie), během (během dne), podle (podle instrukcí), všimnout si / dotknout se + gen (dotknu se krku), kolik + gen (kolik vody), otok nohy / nohou (Fem -a → -y (středa → středy, noha → nohy); Masc/Neut -a/-u)
+INSTRUMENTAL triggers in medical Czech (with, means, before, suffering)	před + time/event (před bolestí, před dvěma dny, před pěti lety), s + with (s jídlem, s močením, s menstruací), trpět + instr (trpím nespavostí / nechutenstvím), tool/means (fonendoskopem, otevřenými ústy), nad + body (nad hlavu/hlavou) (Sg: -em / -ou / -ím; Pl: -y / -ami / -emi)
+TRAP: cítit vs. cítit se (Accusative vs. Nominative/Adverb)	Cítíte únavu? (cítit + ACCUSATIVE noun) vs. Cítíte se unavený/á? (cítit se + NOMINATIVE adj. or adverb dobře/špatně) (From Příznaky nemocí key)
+TRAP: trpět (to suffer from) takes which case?	trpět + INSTRUMENTAL: trpíte nespavostí (insomnia), trpíte nechutenstvím (loss of appetite) (From Příznaky nemocí key)
+TRAP: otoky (swelling) — 3 case patterns	Máte oteklé nohy? (Acc. pl.) / Máte otok nohy? (Gen. sg.) / Máte otok(y) nohou? (Gen. pl.) (From Příznaky nemocí key)
+při + locative: At rest / On exertion / When moving / When exercising	v klidu / při námaze / při pohybu / při cvičení (při + locative)
+při + locative: When walking / eating / passing water / in pain	při chůzi / při jídle / při močení / při bolesti (při + locative)
+při + locative: When working / breathing / inhaling / exhaling	při práci / při dýchání / při nádechu / při výdechu (při + locative)
+při + locative: When sleeping / sitting / relaxing / speaking / swallowing	při spaní / při sezení / při odpočinku / při mluvení / při polykání (při + locative)
+to stop, quit, cease vs. to stop (oneself)	přestat vs. zastavit (se)
+to stand vs. to happen	stát vs. stát se
+stool(s)	stolice
+pregnancy / ectopic pregnancy	těhotenství / mimoděložní těhotenství
+malignant	zhoubný
+to fall	padat (imp. — padám)
+to shiver with cold / shivering / chills	třást se zimou / třesavka / zimnice
+bruise	modřina
+weight / to put on weight	váha / přibrat (na váze)
+to be unconscious	být v bezvědomí
+except	kromě (+ gen.)
+cousin (male)	bratranec
+mumps	příušnice
+breast cancer	rakovina prsu
+hernia	kýla
+bleeding	krvácení
+hospital gown	anděl (From respiratory exam video)
+armpits / collarbones / roof of the mouth / lower eyelids / lap	podpaží / klíčky / patro / dolní víčka / klín (From respiratory exam video)
