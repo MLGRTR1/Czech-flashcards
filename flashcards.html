@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medical Czech Flashcards (204 cards)</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-2: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --good: #22c55e;
+      --again: #f59e0b;
+      --border: rgba(148, 163, 184, 0.2);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px 16px 40px;
+    }
+    header {
+      width: 100%;
+      max-width: 780px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: 1.35rem;
+      margin: 0;
+      font-weight: 700;
+    }
+    .stats {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .controls {
+      width: 100%;
+      max-width: 780px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+      align-items: center;
+    }
+    select, button {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s, transform 0.05s;
+    }
+    button:hover, select:hover {
+      background: var(--surface-2);
+      border-color: var(--accent);
+    }
+    button:active { transform: scale(0.98); }
+    button.active {
+      background: rgba(56, 189, 248, 0.18);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .card-wrap {
+      width: 100%;
+      max-width: 780px;
+      perspective: 1200px;
+      margin-bottom: 18px;
+    }
+    .card {
+      width: 100%;
+      min-height: 310px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: pointer;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      user-select: text;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .badge {
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .card-body {
+      text-align: center;
+      padding: 24px 8px;
+    }
+    .prompt {
+      font-size: 1.55rem;
+      line-height: 1.4;
+      font-weight: 600;
+      margin: 0;
+    }
+    .notes {
+      margin-top: 14px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+    .card-bottom {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .actions {
+      width: 100%;
+      max-width: 780px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      align-items: center;
+    }
+    .nav-group, .grade-group {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .btn-good { border-color: rgba(34, 197, 94, 0.45); color: #86efac; }
+    .btn-good:hover { background: rgba(34, 197, 94, 0.18); border-color: var(--good); }
+    .btn-again { border-color: rgba(245, 158, 11, 0.45); color: #fcd34d; }
+    .btn-again:hover { background: rgba(245, 158, 11, 0.18); border-color: var(--again); }
+    .progress-bar {
+      width: 100%;
+      max-width: 780px;
+      height: 6px;
+      background: var(--surface);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--accent);
+      width: 0%;
+      transition: width 0.2s ease;
+    }
+    .shortcuts {
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      text-align: center;
+    }
+    kbd {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 2px 6px;
+      font-family: monospace;
+      font-size: 0.8rem;
+    }
+    .search-input {
+      flex: 1;
+      min-width: 160px;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Medical Czech Flashcards</h1>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <div class="controls">
+    <select id="categoryFilter">
+      <option value="ALL">All Categories</option>
+    </select>
+    <input class="search-input" id="searchInput" type="text" placeholder="Filter cards..." />
+    <button id="swapBtn" title="Switch front/back language">EN → CS</button>
+    <button id="shuffleBtn">Shuffle</button>
+    <button id="reviewOnlyBtn">Review Missed Only (0)</button>
+    <button id="resetProgressBtn">Reset Progress</button>
+  </div>
+
+  <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+  <div class="card-wrap">
+    <div class="card" id="card">
+      <div class="card-top">
+        <span class="badge" id="cardCategory"></span>
+        <span id="cardSide"></span>
+      </div>
+      <div class="card-body">
+        <p class="prompt" id="cardPrompt"></p>
+        <div class="notes" id="cardNotes"></div>
+      </div>
+      <div class="card-bottom" id="cardHint">Click card or press Space to flip</div>
+    </div>
+  </div>
+
+  <div class="actions">
+    <div class="nav-group">
+      <button id="prevBtn">← Prev</button>
+      <button id="flipBtn">Flip</button>
+      <button id="nextBtn">Next →</button>
+    </div>
+    <div class="grade-group">
+      <button class="btn-again" id="againBtn">Needs Review (1)</button>
+      <button class="btn-good" id="knownBtn">Got It (2)</button>
+    </div>
+  </div>
+
+  <div class="shortcuts">
+    Shortcuts: <kbd>Space</kbd> Flip · <kbd>←</kbd> / <kbd>→</kbd> Navigate · <kbd>1</kbd> Needs Review · <kbd>2</kbd> Got It · <kbd>S</kbd> Shuffle
+  </div>
+
+  <script>
+    const ALL_CARDS = [{"id": 1, "category": "Questions", "en": "Does anyone in your family have diseases like diabetes, hypertension, cancer, or embolism?", "cs": "Má někdo ve vaší rodině nemoci jako cukrovku, hypertenzi (vysoký krevní tlak), rakovinu nebo embolii?", "notes": "cukrovka = diabetes; hypertenze / vysoký krevní tlak = hypertension"}, {"id": 2, "category": "Questions", "en": "Are your parents alive? Are they healthy?", "cs": "Žijou vaši rodiče? Jsou zdraví?", "notes": "rodič (m.), rodiče (m. pl.)"}, {"id": 3, "category": "Questions", "en": "Is your father alive?", "cs": "Žije váš otec / tatínek?", "notes": ""}, {"id": 4, "category": "Questions", "en": "Are your sisters alive?", "cs": "Žijou vaše sestry?", "notes": ""}, {"id": 5, "category": "Questions", "en": "Is your daughter healthy?", "cs": "Je vaše dcera zdravá?", "notes": ""}, {"id": 6, "category": "Questions", "en": "What did your parents die from?", "cs": "Na co zemřeli vaši rodiče?", "notes": ""}, {"id": 7, "category": "Questions", "en": "What did your father die of?", "cs": "Na co zemřel váš otec?", "notes": ""}, {"id": 8, "category": "Questions", "en": "What did your brother die of?", "cs": "Na co zemřel váš bratr?", "notes": ""}, {"id": 9, "category": "Questions", "en": "At what age did your parents die?", "cs": "V kolika letech zemřeli vaši rodiče? / Kolik let měli vaši rodiče, když zemřeli?", "notes": ""}, {"id": 10, "category": "Questions", "en": "At what age did your sister die?", "cs": "V kolika letech vaše sestra zemřela?", "notes": ""}, {"id": 11, "category": "Questions", "en": "When was your mother born?", "cs": "Kdy se narodila vaše matka / maminka?", "notes": "Kdy jste se narodil/a? = When were you born?"}, {"id": 12, "category": "Questions", "en": "Did someone in your family have problems with the thyroid gland?", "cs": "Měl někdo ve vaší rodině potíže se štítnou žlázou?", "notes": "štítná žláza = thyroid gland"}, {"id": 13, "category": "Questions", "en": "Can I ask you a few questions about your family?", "cs": "Můžu se vás zeptat na pár otázek o vaší rodině?", "notes": ""}, {"id": 14, "category": "Questions", "en": "Can I ask you questions about your job?", "cs": "Můžu se vás zeptat na pár otázek o vaší práci?", "notes": ""}, {"id": 15, "category": "Questions", "en": "Are you retired?", "cs": "Jste v důchodu?", "notes": "důchod = retirement, pension"}, {"id": 16, "category": "Questions", "en": "When & how did the pain start?", "cs": "Kdy a jak ta bolest začala?", "notes": ""}, {"id": 17, "category": "Questions", "en": "Did the pain come slowly or suddenly?", "cs": "Začala (Přišla) ta bolest pomalu / postupně, nebo náhle?", "notes": ""}, {"id": 18, "category": "Questions", "en": "How long has the pain lasted? / How long does it hurt?", "cs": "Jak dlouho ta bolest trvá? / Jak dlouho vás to bolí?", "notes": ""}, {"id": 19, "category": "Questions", "en": "Does it hurt more now?", "cs": "Bolí vás to teď víc?", "notes": ""}, {"id": 20, "category": "Questions", "en": "What kind of pain is it? Can you describe it?", "cs": "Jaká je ta bolest? Můžete mi tu bolest popsat? / Můžete ji popsat?", "notes": ""}, {"id": 21, "category": "Questions", "en": "Is the pain dull?", "cs": "Je ta bolest tupá?", "notes": ""}, {"id": 22, "category": "Questions", "en": "Is it severe pain?", "cs": "Je ta bolest silná?", "notes": ""}, {"id": 23, "category": "Questions", "en": "Do you have a burning pain in the chest?", "cs": "Máte pálivou bolest na hrudníku?", "notes": ""}, {"id": 24, "category": "Questions", "en": "What caused / causes the pain? Does anything bring the pain on?", "cs": "Co způsobilo / způsobuje tu bolest? / Způsobuje (Vyvolává) něco tu bolest?", "notes": ""}, {"id": 25, "category": "Questions", "en": "Does anything make the pain better / relieve the pain?", "cs": "Zlepšuje / Zmírňuje něco tu bolest? / Po čem je ta bolest lepší?", "notes": ""}, {"id": 26, "category": "Questions", "en": "Does anything make the pain worse / aggravate the pain?", "cs": "Zhoršuje něco tu bolest? / Po čem je ta bolest horší?", "notes": ""}, {"id": 27, "category": "Questions", "en": "Does the pain radiate anywhere?", "cs": "Šíří se ta bolest někam? (Kam?)", "notes": ""}, {"id": 28, "category": "Questions", "en": "Is the pain worse at rest or during exertion?", "cs": "Je ta bolest horší v klidu nebo při námaze? / Zhoršuje se ta bolest v klidu nebo při námaze?", "notes": "námaha = effort, exertion"}, {"id": 29, "category": "Questions", "en": "Does it hurt at rest?", "cs": "Bolí to v klidu?", "notes": ""}, {"id": 30, "category": "Questions", "en": "Does it hurt before or after a meal? / Does it have any association with food?", "cs": "Bolí to před jídlem nebo po jídle? / Souvisí to nějak s jídlem?", "notes": ""}, {"id": 31, "category": "Questions", "en": "Does it hurt when you inhale?", "cs": "Bolí to, když se nadechnete? / Bolí vás to při nádechu?", "notes": ""}, {"id": 32, "category": "Questions", "en": "Does the pain wake you up at night?", "cs": "Budí vás ta bolest v noci?", "notes": ""}, {"id": 33, "category": "Questions", "en": "Do you wake up often?", "cs": "Budíte se často?", "notes": ""}, {"id": 34, "category": "Questions", "en": "Did anything similar happen to you in the past / before?", "cs": "Stalo se vám něco podobného v minulosti? / Stalo se vám to někdy předtím?", "notes": "podobný = similar; předtím = before, previously"}, {"id": 35, "category": "Questions", "en": "Did you take anything for the pain? / Do you take any painkillers?", "cs": "Vzal jste si nějaký lék proti bolesti? / Berete (Bral jste) nějaké léky proti bolesti?", "notes": "proti + dative; bolest (f.)"}, {"id": 36, "category": "Questions", "en": "Did you eat anything before the pain started? / What did you eat before the pain?", "cs": "Jedl jste něco před bolestí? / Co jste jedl před bolestí?", "notes": "před + instrumental"}, {"id": 37, "category": "Questions", "en": "Did you eat anything this morning?", "cs": "Jedl/a jste něco dnes ráno?", "notes": ""}, {"id": 38, "category": "Questions", "en": "Did you eat yesterday?", "cs": "Jedl/a jste včera?", "notes": ""}, {"id": 39, "category": "Questions", "en": "How much water did you drink today?", "cs": "Kolik vody jste dnes vypil/vypila?", "notes": ""}, {"id": 40, "category": "Questions", "en": "Have you lost / gained weight lately? How much? For how long?", "cs": "Zhubnul/a jste / Tloustnete v poslední době? O kolik kilogramů jste zhubnul/a? Za jak dlouho?", "notes": ""}, {"id": 41, "category": "Questions", "en": "Do you have appetite?", "cs": "Máte chuť k jídlu?", "notes": ""}, {"id": 42, "category": "Questions", "en": "Do you have nausea? (Are you nauseated?)", "cs": "Je vám nevolno (špatně od žaludku)?", "notes": "Je mi nevolno / Zvedá se mi žaludek = I feel nausea"}, {"id": 43, "category": "Questions", "en": "Does the nausea often last for a few hours?", "cs": "Trvá nevolnost často několik hodin?", "notes": ""}, {"id": 44, "category": "Questions", "en": "How many times did you vomit?", "cs": "Kolikrát jste zvracel/a?", "notes": ""}, {"id": 45, "category": "Questions", "en": "Did you vomit after food?", "cs": "Zvracel/a jste po jídle?", "notes": ""}, {"id": 46, "category": "Questions", "en": "Do you have heartburn?", "cs": "Pálí vás žáha? / Máte pálení žáhy?", "notes": ""}, {"id": 47, "category": "Questions", "en": "Do you have diarrhea?", "cs": "Máte průjem?", "notes": ""}, {"id": 48, "category": "Questions", "en": "Is there blood or mucus in your stool?", "cs": "Je ve stolici krev nebo hlen? / Ve vaší stolici je krev nebo hlen?", "notes": ""}, {"id": 49, "category": "Questions", "en": "When did the bleeding start?", "cs": "Kdy začalo krvácení?", "notes": "krvácení = bleeding"}, {"id": 50, "category": "Questions", "en": "Do you (often) have nosebleeds?", "cs": "Krvácíte často z nosu? / Máte (často) krvácení z nosu?", "notes": ""}, {"id": 51, "category": "Questions", "en": "Do you have any allergies? What are you allergic to?", "cs": "Máte nějaké alergie (nějakou alergii)? / Jste na něco alergický/á? / Na co jste alergický/á?", "notes": ""}, {"id": 52, "category": "Questions", "en": "Are you allergic to drugs, dust, or pollen?", "cs": "Jste alergický/á na nějaké léky, na prach, na pyl?", "notes": ""}, {"id": 53, "category": "Questions", "en": "How does the allergy manifest? Rash? Dyspnea?", "cs": "Jak se ta alergie projevuje? Máte vyrážku? Dušnost?", "notes": ""}, {"id": 54, "category": "Questions", "en": "Do you smoke? Does your wife smoke also?", "cs": "Kouříte? Kouří vaše manželka také?", "notes": ""}, {"id": 55, "category": "Questions", "en": "Does someone in your house smoke?", "cs": "Kouří někdo u vás doma?", "notes": ""}, {"id": 56, "category": "Questions", "en": "When and why did you stop smoking?", "cs": "Kdy a proč jste přestal/a kouřit?", "notes": ""}, {"id": 57, "category": "Questions", "en": "Do you cough recently?", "cs": "Kašlete v poslední době?", "notes": ""}, {"id": 58, "category": "Questions", "en": "Do you cough all the time / sometimes / at night?", "cs": "Kašlete pořád / někdy / v noci?", "notes": "kašlat (imp.) = to cough"}, {"id": 59, "category": "Questions", "en": "What kind is your cough? Wet or dry?", "cs": "Jaký je ten kašel? Vlhký kašel nebo suchý kašel?", "notes": "Máte suchý kašel? = Your cough is dry?"}, {"id": 60, "category": "Questions", "en": "Do you cough up blood?", "cs": "Vykašláváte krev? / Kašlete krev?", "notes": "vykašlat (perf.) / vykašlávat (imp.)"}, {"id": 61, "category": "Questions", "en": "Do you cough up any phlegm?", "cs": "Vykašláváte hlen?", "notes": ""}, {"id": 62, "category": "Questions", "en": "Do you have shortness of breath (dyspnea)?", "cs": "Máte dušnost? / Jste dušný / dušná?", "notes": ""}, {"id": 63, "category": "Questions", "en": "Do you have shortness of breath at rest?", "cs": "Máte dušnost v klidu?", "notes": ""}, {"id": 64, "category": "Questions", "en": "Do you have shortness of breath when walking up stairs / uphill?", "cs": "Máte dušnost při chůzi do schodů / po schodech?", "notes": ""}, {"id": 65, "category": "Questions", "en": "Do you have fever / a temperature? What is your temperature?", "cs": "Máte horečku? / Máte teplotu? / Jaká je vaše teplota?", "notes": ""}, {"id": 66, "category": "Questions", "en": "Did you have the flu recently?", "cs": "Měl jste nedávno chřipku?", "notes": ""}, {"id": 67, "category": "Questions", "en": "Have you had headaches before?", "cs": "Měl jste předtím bolesti hlavy?", "notes": ""}, {"id": 68, "category": "Questions", "en": "Do you have palpitations?", "cs": "Buší vám srdce?", "notes": "bušení srdce = palpitations"}, {"id": 69, "category": "Questions", "en": "Do you sweat? Is the sweat cold or hot?", "cs": "Potíte se? Je ten pot studený nebo horký?", "notes": "Potíte se hodně? = Do you sweat a lot?"}, {"id": 70, "category": "Questions", "en": "Do you have any swellings of the ankle or foot?", "cs": "Máte nějaké otoky kotníků nebo nohou?", "notes": "kotníků / nohou (pl.)"}, {"id": 71, "category": "Questions", "en": "Does your hair fall out?", "cs": "Padají vám vlasy?", "notes": ""}, {"id": 72, "category": "Questions", "en": "Do your hands shake? How long have your hands been shaking?", "cs": "Třesou se vám ruce? Jak dlouho se vám třesou ruce?", "notes": ""}, {"id": 73, "category": "Questions", "en": "Have you fainted / been unconscious recently?", "cs": "Byl jste v bezvědomí v poslední době?", "notes": "být v bezvědomí = to be unconscious"}, {"id": 74, "category": "Questions", "en": "Did you have common childhood diseases?", "cs": "Měl jste běžné dětské nemoci?", "notes": ""}, {"id": 75, "category": "Questions", "en": "Did you have tonsillitis? When? / Have you had recurrent tonsillitis?", "cs": "Měl jste angínu? Kdy? / Měl jste někdy časté angíny?", "notes": "časté angíny = recurrent tonsillitis"}, {"id": 76, "category": "Questions", "en": "Are you vaccinated against tetanus / TB?", "cs": "Máte očkování proti tetanu / tuberkulóze?", "notes": "proti + dative"}, {"id": 77, "category": "Questions", "en": "Did you undergo / ever have any operations?", "cs": "Měl jste někdy nějaké operace? / Podstoupil jste nějaké operace?", "notes": ""}, {"id": 78, "category": "Questions", "en": "Did you have any injuries? Do you have any consequences?", "cs": "Měl/a jste nějaké úrazy? Máte nějaké následky?", "notes": ""}, {"id": 79, "category": "Questions", "en": "Do you have any other problems?", "cs": "Máte nějaké jiné potíže?", "notes": ""}, {"id": 80, "category": "Questions", "en": "Did you ever think about committing suicide?", "cs": "Myslel jste někdy na sebevraždu?", "notes": "sebevražda = suicide"}, {"id": 81, "category": "Questions", "en": "How many childbirths did you have and when?", "cs": "Kolikrát jste rodila a kdy? / Kolik porodů jste měla?", "notes": "rodit = to give birth; rodit se = to be born"}, {"id": 82, "category": "Questions", "en": "Have you ever been pregnant?", "cs": "Byla jste někdy těhotná?", "notes": ""}, {"id": 83, "category": "Questions", "en": "Did you have an abortion or miscarriage?", "cs": "Měla jste interrupci nebo spontánní potrat? / Měla jste nějaké potraty?", "notes": "interrupce = abortion; spontánní potrat = miscarriage"}, {"id": 84, "category": "Questions", "en": "Have you ever had an ectopic pregnancy?", "cs": "Měla jste někdy mimoděložní těhotenství?", "notes": "mimoděložní těhotenství = ectopic pregnancy"}, {"id": 85, "category": "Questions", "en": "Do you take contraceptives? Which?", "cs": "Berete / Užíváte nějakou antikoncepci? Jakou?", "notes": "antikoncepce = contraceptives"}, {"id": 86, "category": "Instructions", "en": "Come here. / Come in.", "cs": "Pojďte sem. (Pojď sem.) / Pojďte dál.", "notes": ""}, {"id": 87, "category": "Instructions", "en": "Sit down. / Sit down here (on the chair).", "cs": "Posaďte se. / Sedněte si sem (tady na židli).", "notes": "posadit se = to sit down"}, {"id": 88, "category": "Instructions", "en": "Strip to your underwear (please).", "cs": "Svlékněte se do spodního prádla.", "notes": "Svlékněte se do půl těla = Strip to the waist"}, {"id": 89, "category": "Instructions", "en": "Take off your shirt / glasses / shoes.", "cs": "Sundejte si tričko / brýle / boty. (Můžete si sundat ...)", "notes": "Vezměte si brýle = Put on your glasses"}, {"id": 90, "category": "Instructions", "en": "Can you take off your trousers / jacket?", "cs": "Můžete si sundat kalhoty / bundu?", "notes": ""}, {"id": 91, "category": "Instructions", "en": "Put on the pyjamas.", "cs": "Oblékněte si pyžamo.", "notes": "obléknout se = to get dressed; pyžamo (n.)"}, {"id": 92, "category": "Instructions", "en": "Roll up your sleeve.", "cs": "Vyhrňte si rukáv. (Můžete si vyhrnout rukáv?)", "notes": "vyhrnout si = to roll up"}, {"id": 93, "category": "Instructions", "en": "Lie down on your back.", "cs": "Lehněte si na záda.", "notes": ""}, {"id": 94, "category": "Instructions", "en": "Lie down on your right / left side.", "cs": "Lehněte si na pravý / levý bok.", "notes": ""}, {"id": 95, "category": "Instructions", "en": "Relax (release) your abdomen.", "cs": "Uvolněte břicho (svaly na břichu).", "notes": "uvolnit (se) = to relax"}, {"id": 96, "category": "Instructions", "en": "Swallow, please.", "cs": "Polkněte, prosím. (Polkni.)", "notes": "polknout (perf.) / polykat (imp.)"}, {"id": 97, "category": "Instructions", "en": "Open / close your mouth.", "cs": "Otevřete / zavřete ústa.", "notes": ""}, {"id": 98, "category": "Instructions", "en": "Show me your tongue. / Put out your tongue.", "cs": "Ukažte mi jazyk. / Vyplázněte jazyk.", "notes": ""}, {"id": 99, "category": "Instructions", "en": "Smile, please.", "cs": "Usmějte se, prosím.", "notes": ""}, {"id": 100, "category": "Instructions", "en": "Cover your left / right eye / both eyes.", "cs": "Zakryjte si levé oko / pravé oko / obě oči.", "notes": "zakrýt si = to cover"}, {"id": 101, "category": "Instructions", "en": "Turn (rotate) your head to the right / left.", "cs": "Otočte (Dejte) hlavu doprava / doleva.", "notes": "otočit = to turn; uklonit = to tilt; zaklonit = to tilt back"}, {"id": 102, "category": "Instructions", "en": "Tilt your head backward / to the right, now left.", "cs": "Zakloňte hlavu. / Ukloňte hlavu doprava, teď doleva.", "notes": ""}, {"id": 103, "category": "Instructions", "en": "Take a deep breath.", "cs": "Zhluboka se nadechněte.", "notes": "nádech = inhalation"}, {"id": 104, "category": "Instructions", "en": "Exhale / Breathe out.", "cs": "Vydechněte.", "notes": "výdech = exhalation"}, {"id": 105, "category": "Instructions", "en": "Hold your breath. Don't breathe.", "cs": "Zadržte dech, nedýchejte.", "notes": "zadržet = to hold"}, {"id": 106, "category": "Instructions", "en": "Lean forward.", "cs": "Předkloňte se.", "notes": "předklonit se = to lean forward"}, {"id": 107, "category": "Instructions", "en": "Stretch your arms forward.", "cs": "Předpažte.", "notes": "předpažit = to stretch one's arms forward"}, {"id": 108, "category": "Instructions", "en": "Raise your hands above your head. / Can you raise your hands?", "cs": "Zvedněte obě ruce nad hlavu. / Dejte ruce nahoru. / Můžete zvednout ruce?", "notes": "nad + instrumental"}, {"id": 109, "category": "Instructions", "en": "Bend your left knee / knees.", "cs": "Pokrčte (Ohněte) levé koleno / kolena.", "notes": "pokrčit / ohnout = to bend"}, {"id": 110, "category": "Instructions", "en": "Stretch your legs.", "cs": "Natáhněte si nohy.", "notes": "natáhnout = to stretch"}, {"id": 111, "category": "Instructions", "en": "Pull your knees to your chest.", "cs": "Přitáhněte si kolena k hrudníku.", "notes": ""}, {"id": 112, "category": "Instructions", "en": "Clench your fist.", "cs": "Sevřete ruku v pěst.", "notes": ""}, {"id": 113, "category": "Instructions", "en": "Try to stand.", "cs": "Zkuste se postavit (na nohy).", "notes": "zkusit (perf.) / zkoušet (imp.) = to try; postavit se = to stand"}, {"id": 114, "category": "Instructions", "en": "Show me please where exactly it hurts.", "cs": "Ukažte mi prosím, kde přesně to bolí.", "notes": ""}, {"id": 115, "category": "Instructions", "en": "I will check your feet now.", "cs": "Teď vám vyšetřím nohy.", "notes": ""}, {"id": 116, "category": "Instructions", "en": "Can I examine your right ear?", "cs": "Můžu vám vyšetřit pravé ucho?", "notes": ""}, {"id": 117, "category": "Instructions", "en": "Can I listen to your lungs?", "cs": "Můžu si poslechnout vaše plíce?", "notes": ""}, {"id": 118, "category": "Instructions", "en": "Can I palpate your neck / left leg?", "cs": "Můžu vám pohmatat krk / levou nohu?", "notes": ""}, {"id": 119, "category": "Patient Statements", "en": "The cough stopped 2 days ago.", "cs": "Kašel přestal před dvěma dny.", "notes": "přestat = to stop, cease"}, {"id": 120, "category": "Patient Statements", "en": "Last year I fractured (broke) my right arm.", "cs": "Loni jsem si zlomil/a pravou ruku.", "notes": "zlomit si ruku (perf.) = to break one's arm/hand"}, {"id": 121, "category": "Patient Statements", "en": "I noticed that there was mucus in the stools.", "cs": "Všiml jsem si, že ve stolici byl hlen. (Všiml jsem si, že jsem měl ve stolici hlen.)", "notes": "všimnout si + gen.; Nevšiml jsem si toho = I didn't notice it"}, {"id": 122, "category": "Patient Statements", "en": "Not long ago (Recently) I had an operation of the appendix.", "cs": "Nedávno jsem měl/a operaci slepého střeva. (Nedávno jsem byl/a na operaci slepého střeva.)", "notes": "slepé střevo = appendix"}, {"id": 123, "category": "Patient Statements", "en": "I had a gallbladder operation.", "cs": "Měla jsem operaci žlučníku.", "notes": ""}, {"id": 124, "category": "Patient Statements", "en": "At the age of 80, they took my tonsils out.", "cs": "V osmdesáti letech mi vzali krční mandle.", "notes": "krční mandle = tonsils"}, {"id": 125, "category": "Patient Statements", "en": "I often had tonsillitis, at the age of 16 I had my tonsils taken out.", "cs": "Měla jsem často angínu, v 16 letech mi vzali krční mandle.", "notes": ""}, {"id": 126, "category": "Patient Statements", "en": "I don't have appetite because my stomach constantly bothers me.", "cs": "Nemám chuť k jídlu, protože se mi pořád zvedá žaludek.", "notes": "Zvedá se mi žaludek = I have an upset stomach"}, {"id": 127, "category": "Patient Statements", "en": "I have heartburn. / I often have heartburn.", "cs": "Pálí mě žáha. / Mám pálení žáhy. / Často mě pálí žáha.", "notes": ""}, {"id": 128, "category": "Patient Statements", "en": "My head spins. / I feel dizzy.", "cs": "Točí se mi hlava. / Motá se mi hlava. / Mám závratě.", "notes": ""}, {"id": 129, "category": "Patient Statements", "en": "I feel sick (for the whole day).", "cs": "Je mi (celý den) špatně. / Cítím se na zvracení celý den.", "notes": ""}, {"id": 130, "category": "Patient Statements", "en": "I can't clench my fist.", "cs": "Nemůžu sevřít ruku v pěst.", "notes": ""}, {"id": 131, "category": "Patient Statements", "en": "I cannot stand on my feet.", "cs": "Nemůžu se postavit na nohy.", "notes": ""}, {"id": 132, "category": "Patient Statements", "en": "My hair is falling out.", "cs": "Padají mi vlasy.", "notes": ""}, {"id": 133, "category": "Patient Statements", "en": "I have a tremor in my hands / My hands shake.", "cs": "Třesou se mi ruce.", "notes": ""}, {"id": 134, "category": "Patient Statements", "en": "I have enlarged lymph nodes in the groin.", "cs": "Mám zvětšené uzliny v tříslech.", "notes": ""}, {"id": 135, "category": "Patient Statements", "en": "I have put on weight.", "cs": "Přibrala jsem na váze.", "notes": "přibrat (na váze) = to put on weight"}, {"id": 136, "category": "Patient Statements", "en": "Yes, I have warm reddish joints.", "cs": "Ano, mám teplé a zarudlé klouby.", "notes": ""}, {"id": 137, "category": "Patient Statements", "en": "I think my head hurts during menstruation / is related to menstruation.", "cs": "Myslím, že moje bolesti hlavy souvisí s menstruací. (Myslím, že mě bolí hlava při menstruaci.)", "notes": ""}, {"id": 138, "category": "Patient Statements", "en": "I have bruises on the whole body. / Bruise on thigh.", "cs": "Mám modřiny po celém těle. / Modřina na stehně.", "notes": "modřina = bruise"}, {"id": 139, "category": "Patient Statements", "en": "Five years ago, I had a spine injury.", "cs": "Před pěti lety jsem měl/a úraz páteře.", "notes": ""}, {"id": 140, "category": "Patient Statements", "en": "It hurts me when I stand.", "cs": "Bolí mě to, když stojím.", "notes": ""}, {"id": 141, "category": "Patient Statements", "en": "I have pain when I inhale.", "cs": "Bolí mě při nádechu. / Bolí mě, když se nadechnu. / Mám bolesti při nádechu.", "notes": ""}, {"id": 142, "category": "Patient Statements", "en": "I don't know what caused your pain.", "cs": "Nevím, co způsobilo vaši bolest.", "notes": ""}, {"id": 143, "category": "Patient Statements", "en": "Except the embolism I had no other health problems.", "cs": "Kromě embolie jsem neměl/neměla jiné potíže.", "notes": "kromě = except"}, {"id": 144, "category": "Patient Statements", "en": "In my childhood, I had chickenpox.", "cs": "V dětství jsem měl/měla neštovice.", "notes": "neštovice = chickenpox"}, {"id": 145, "category": "Patient Statements", "en": "I stopped smoking because last year I had a stroke.", "cs": "Přestal/a jsem kouřit, protože jsem vloni měl/měla mrtvici.", "notes": "mrtvice = stroke"}, {"id": 146, "category": "Patient Statements", "en": "My grandfather had a heart defect, but I don't know which.", "cs": "Můj dědeček měl srdeční vadu, ale nevím, jakou.", "notes": "srdeční vada = heart defect"}, {"id": 147, "category": "Organs", "en": "Urinary bladder", "cs": "močový měchýř (m.)", "notes": ""}, {"id": 148, "category": "Organs", "en": "Uterus", "cs": "děloha (f.)", "notes": ""}, {"id": 149, "category": "Organs", "en": "Large intestine", "cs": "tlusté střevo", "notes": ""}, {"id": 150, "category": "Organs", "en": "Small intestine", "cs": "tenké střevo", "notes": ""}, {"id": 151, "category": "Organs", "en": "Ovary / Ovaries", "cs": "vaječník (m.) / vaječníky (pl.)", "notes": ""}, {"id": 152, "category": "Organs", "en": "Kidney / Kidneys", "cs": "ledvina / ledviny (pl.)", "notes": ""}, {"id": 153, "category": "Organs", "en": "Liver", "cs": "játra (pl.)", "notes": ""}, {"id": 154, "category": "Organs", "en": "Gall bladder", "cs": "žlučník (m.)", "notes": ""}, {"id": 155, "category": "Organs", "en": "Pancreas", "cs": "slinivka břišní", "notes": ""}, {"id": 156, "category": "Organs", "en": "Skin", "cs": "kůže / pokožka", "notes": ""}, {"id": 157, "category": "Organs", "en": "Jaundice / Jaundiced", "cs": "žloutenka / žlutý", "notes": ""}, {"id": 158, "category": "Organs", "en": "Gallstone / Gallstones", "cs": "žlučový kámen / žlučníkové kameny", "notes": ""}, {"id": 159, "category": "Vocabulary", "en": "last year", "cs": "loni / vloni", "notes": ""}, {"id": 160, "category": "Vocabulary", "en": "long ago (a long time ago)", "cs": "dávno", "notes": ""}, {"id": 161, "category": "Vocabulary", "en": "not long ago / recently", "cs": "nedávno", "notes": ""}, {"id": 162, "category": "Vocabulary", "en": "always", "cs": "pořád (vždycky, vždy)", "notes": ""}, {"id": 163, "category": "Vocabulary", "en": "for a while / a while / in a while", "cs": "chvíli / chvíle / za chvíli", "notes": ""}, {"id": 164, "category": "Vocabulary", "en": "to stop, to quit, to cease", "cs": "přestat", "notes": ""}, {"id": 165, "category": "Vocabulary", "en": "to stop (oneself)", "cs": "zastavit (se)", "notes": ""}, {"id": 166, "category": "Vocabulary", "en": "to stand", "cs": "stát", "notes": ""}, {"id": 167, "category": "Vocabulary", "en": "to happen", "cs": "stát se", "notes": ""}, {"id": 168, "category": "Vocabulary", "en": "stool(s)", "cs": "stolice", "notes": ""}, {"id": 169, "category": "Vocabulary", "en": "pregnancy", "cs": "těhotenství", "notes": ""}, {"id": 170, "category": "Vocabulary", "en": "malignant", "cs": "zhoubný", "notes": ""}, {"id": 171, "category": "Vocabulary", "en": "to fall", "cs": "padat (imp. — padám)", "notes": ""}, {"id": 172, "category": "Vocabulary", "en": "to shiver with cold", "cs": "třást se zimou", "notes": ""}, {"id": 173, "category": "Vocabulary", "en": "shivering / I am shivering", "cs": "třesavka / Mám třesavku.", "notes": ""}, {"id": 174, "category": "Vocabulary", "en": "chills", "cs": "zimnice", "notes": ""}, {"id": 175, "category": "Vocabulary", "en": "bruise", "cs": "modřina", "notes": ""}, {"id": 176, "category": "Vocabulary", "en": "weight / to put on weight", "cs": "váha / přibrat (na váze)", "notes": ""}, {"id": 177, "category": "Vocabulary", "en": "to be unconscious", "cs": "být v bezvědomí", "notes": ""}, {"id": 178, "category": "Vocabulary", "en": "ectopic pregnancy", "cs": "mimoděložní těhotenství", "notes": ""}, {"id": 179, "category": "Vocabulary", "en": "except", "cs": "kromě", "notes": ""}, {"id": 180, "category": "Vocabulary", "en": "cousin (male)", "cs": "bratranec", "notes": ""}, {"id": 181, "category": "Vocabulary", "en": "mumps", "cs": "příušnice", "notes": ""}, {"id": 182, "category": "Vocabulary", "en": "May (month)", "cs": "květen", "notes": ""}, {"id": 183, "category": "Vocabulary", "en": "Tuesday", "cs": "úterý", "notes": ""}, {"id": 184, "category": "Vocabulary", "en": "breast cancer", "cs": "rakovina prsu", "notes": ""}, {"id": 185, "category": "Vocabulary", "en": "hernia", "cs": "kýla", "notes": ""}, {"id": 186, "category": "Vocabulary", "en": "bleeding", "cs": "krvácení", "notes": ""}, {"id": 187, "category": "Time & Grammar", "en": "At rest (When I am at rest...)", "cs": "v klidu (Když jsem v klidu...)", "notes": "při + locative / když + clause"}, {"id": 188, "category": "Time & Grammar", "en": "On exertion (When I exert myself...)", "cs": "při námaze (Když se namáhám...)", "notes": "při + locative"}, {"id": 189, "category": "Time & Grammar", "en": "When I move", "cs": "při pohybu (Když se pohybuji...)", "notes": "při + locative"}, {"id": 190, "category": "Time & Grammar", "en": "When I exercise", "cs": "při cvičení (Když cvičím...)", "notes": "při + locative"}, {"id": 191, "category": "Time & Grammar", "en": "When I walk", "cs": "při chůzi (Když chodím...)", "notes": "při + locative"}, {"id": 192, "category": "Time & Grammar", "en": "When I eat", "cs": "při jídle (Když jím...)", "notes": "při + locative"}, {"id": 193, "category": "Time & Grammar", "en": "When I pass water (urinate)", "cs": "při močení (Když močím...)", "notes": "při + locative"}, {"id": 194, "category": "Time & Grammar", "en": "When I am in pain", "cs": "při bolesti (Když to bolí / když mám bolest...)", "notes": "při + locative"}, {"id": 195, "category": "Time & Grammar", "en": "When I work", "cs": "při práci (Když pracuji...)", "notes": "při + locative"}, {"id": 196, "category": "Time & Grammar", "en": "When I breathe", "cs": "při dýchání (Když dýchám...)", "notes": "při + locative"}, {"id": 197, "category": "Time & Grammar", "en": "When I breathe in (inhale)", "cs": "při nádechu (Když se nadechuji...)", "notes": "při + locative"}, {"id": 198, "category": "Time & Grammar", "en": "When I breathe out (exhale)", "cs": "při výdechu (Když vydechuji...)", "notes": "při + locative"}, {"id": 199, "category": "Time & Grammar", "en": "When I sleep", "cs": "při spaní (Když spím...)", "notes": "při + locative"}, {"id": 200, "category": "Time & Grammar", "en": "When I sit", "cs": "při sezení (Když sedím...)", "notes": "při + locative"}, {"id": 201, "category": "Time & Grammar", "en": "When I relax", "cs": "při odpočinku (Když odpočívám...)", "notes": "při + locative"}, {"id": 202, "category": "Time & Grammar", "en": "When I speak", "cs": "při mluvení (Když mluvím...)", "notes": "při + locative"}, {"id": 203, "category": "Time & Grammar", "en": "When I do some sport", "cs": "při sportu (Když sportuji...)", "notes": "při + locative"}, {"id": 204, "category": "Time & Grammar", "en": "When I swallow", "cs": "při polykání (Když polykám...)", "notes": "při + locative"}];
+    const STORAGE_KEY = "med_czech_flashcards_v1";
+
+    let saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{"known":[],"missed":[]}');
+    let knownSet = new Set(saved.known || []);
+    let missedSet = new Set(saved.missed || []);
+
+    let deck = [...ALL_CARDS];
+    let index = 0;
+    let flipped = false;
+    let csFirst = false;
+    let reviewOnly = false;
+
+    const categoryFilter = document.getElementById("categoryFilter");
+    const searchInput = document.getElementById("searchInput");
+    const swapBtn = document.getElementById("swapBtn");
+    const shuffleBtn = document.getElementById("shuffleBtn");
+    const reviewOnlyBtn = document.getElementById("reviewOnlyBtn");
+    const resetProgressBtn = document.getElementById("resetProgressBtn");
+
+    const categories = [...new Set(ALL_CARDS.map(c => c.category))];
+    for (const cat of categories) {
+      const opt = document.createElement("option");
+      opt.value = cat;
+      opt.textContent = `${cat} (${ALL_CARDS.filter(c => c.category === cat).length})`;
+      categoryFilter.appendChild(opt);
+    }
+
+    function saveState() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        known: [...knownSet],
+        missed: [...missedSet]
+      }));
+    }
+
+    function rebuildDeck(preserveOrder = false) {
+      const cat = categoryFilter.value;
+      const q = searchInput.value.trim().toLowerCase();
+      let filtered = ALL_CARDS.filter(c => {
+        if (cat !== "ALL" && c.category !== cat) return false;
+        if (reviewOnly && !missedSet.has(c.id)) return false;
+        if (q && !(c.en.toLowerCase().includes(q) || c.cs.toLowerCase().includes(q) || c.notes.toLowerCase().includes(q))) return false;
+        return true;
+      });
+      if (!preserveOrder) {
+        deck = filtered;
+      } else {
+        const ids = new Set(filtered.map(c => c.id));
+        deck = deck.filter(c => ids.has(c.id));
+      }
+      index = Math.min(index, Math.max(0, deck.length - 1));
+      flipped = false;
+      render();
+    }
+
+    function shuffleDeck() {
+      for (let i = deck.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [deck[i], deck[j]] = [deck[j], deck[i]];
+      }
+      index = 0;
+      flipped = false;
+      render();
+    }
+
+    function render() {
+      reviewOnlyBtn.textContent = `Review Missed Only (${missedSet.size})`;
+      reviewOnlyBtn.classList.toggle("active", reviewOnly);
+      swapBtn.textContent = csFirst ? "CS → EN" : "EN → CS";
+
+      const total = deck.length;
+      document.getElementById("stats").textContent =
+        total === 0
+          ? "0 cards match"
+          : `Card ${index + 1} / ${total} · Known: ${knownSet.size} / ${ALL_CARDS.length}`;
+
+      const pct = total === 0 ? 0 : ((index + 1) / total) * 100;
+      document.getElementById("progressFill").style.width = `${pct}%`;
+
+      const cardCategory = document.getElementById("cardCategory");
+      const cardSide = document.getElementById("cardSide");
+      const cardPrompt = document.getElementById("cardPrompt");
+      const cardNotes = document.getElementById("cardNotes");
+
+      if (total === 0) {
+        cardCategory.textContent = "Empty";
+        cardSide.textContent = "";
+        cardPrompt.textContent = "No flashcards match the current filter.";
+        cardNotes.textContent = "";
+        return;
+      }
+
+      const card = deck[index];
+      const showCzech = csFirst ? !flipped : flipped;
+      const statusTag = knownSet.has(card.id) ? " · ✓ Known" : missedSet.has(card.id) ? " · ↻ Review" : "";
+
+      cardCategory.textContent = card.category + statusTag;
+      cardSide.textContent = showCzech ? "CZECH (BACK)" : "ENGLISH (FRONT)";
+      if (csFirst) {
+        cardSide.textContent = showCzech ? "CZECH (FRONT)" : "ENGLISH (BACK)";
+      }
+      cardPrompt.textContent = showCzech ? card.cs : card.en;
+      cardNotes.textContent = flipped && card.notes ? card.notes : "";
+    }
+
+    function flip() {
+      if (deck.length === 0) return;
+      flipped = !flipped;
+      render();
+    }
+
+    function next() {
+      if (deck.length === 0) return;
+      index = (index + 1) % deck.length;
+      flipped = false;
+      render();
+    }
+
+    function prev() {
+      if (deck.length === 0) return;
+      index = (index - 1 + deck.length) % deck.length;
+      flipped = false;
+      render();
+    }
+
+    function markKnown() {
+      if (deck.length === 0) return;
+      const id = deck[index].id;
+      knownSet.add(id);
+      missedSet.delete(id);
+      saveState();
+      if (reviewOnly) rebuildDeck(true);
+      else next();
+    }
+
+    function markMissed() {
+      if (deck.length === 0) return;
+      const id = deck[index].id;
+      missedSet.add(id);
+      knownSet.delete(id);
+      saveState();
+      next();
+    }
+
+    document.getElementById("card").addEventListener("click", flip);
+    document.getElementById("flipBtn").addEventListener("click", flip);
+    document.getElementById("nextBtn").addEventListener("click", next);
+    document.getElementById("prevBtn").addEventListener("click", prev);
+    document.getElementById("knownBtn").addEventListener("click", markKnown);
+    document.getElementById("againBtn").addEventListener("click", markMissed);
+    shuffleBtn.addEventListener("click", shuffleDeck);
+    swapBtn.addEventListener("click", () => { csFirst = !csFirst; flipped = false; render(); });
+    reviewOnlyBtn.addEventListener("click", () => { reviewOnly = !reviewOnly; rebuildDeck(); });
+    resetProgressBtn.addEventListener("click", () => {
+      knownSet.clear();
+      missedSet.clear();
+      reviewOnly = false;
+      saveState();
+      rebuildDeck();
+    });
+    categoryFilter.addEventListener("change", () => rebuildDeck());
+    searchInput.addEventListener("input", () => rebuildDeck());
+
+    document.addEventListener("keydown", (e) => {
+      if (document.activeElement === searchInput) return;
+      if (e.code === "Space" || e.code === "Enter") { e.preventDefault(); flip(); }
+      else if (e.code === "ArrowRight") next();
+      else if (e.code === "ArrowLeft") prev();
+      else if (e.key === "1") markMissed();
+      else if (e.key === "2") markKnown();
+      else if (e.key.toLowerCase() === "s") shuffleDeck();
+    });
+
+    render();
+  </script>
+</body>
+</html>
