@@ -848,6 +848,9 @@ html_template = f"""<!DOCTYPE html>
 html_path = OUT_DIR / "flashcards.html"
 html_path.write_text(html_template, encoding="utf-8")
 
+index_path = OUT_DIR / "index.html"
+index_path.write_text(html_template, encoding="utf-8")
+
 print(f"Generated {len(CARDS)} flashcards in {OUT_DIR}")
 for cat in dict.fromkeys(c[0] for c in CARDS):
     count = sum(1 for c in CARDS if c[0] == cat)
