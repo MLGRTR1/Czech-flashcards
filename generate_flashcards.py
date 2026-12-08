@@ -198,6 +198,7 @@ RAW_CARDS = [
     ("Instructions", "Can I listen to your lungs? / Can I palpate your neck / left leg?", "Můžu si poslechnout vaše plíce? / Můžu vám pohmatat krk / levou nohu?", ""),
     ("Instructions", "Do you have any questions for me? Do you feel well?", "Máte na mě nějaké otázky? Cítíte se dobře?", "Video script: End"),
     ("Instructions", "Thank you very much for your cooperation. Goodbye.", "Děkuji vám moc za ochotnou spolupráci. Na shledanou.", "Video script: End"),
+    ("Instructions", "Does your belly hurt anywhere?", "Bolí vás někde břicho?", "Video script: Lying down"),
 
     # =========================================================================
     # 3. PATIENT STATEMENTS & SYMPTOMS
@@ -252,6 +253,11 @@ RAW_CARDS = [
     ("Clinic Communication", "I think it is nothing serious.", "Myslím, že to není nic vážného.", ""),
     ("Clinic Communication", "Mrs. Suchá, I hope you get well soon.", "Paní Suchá, doufám, že se brzy uzdravíte.", ""),
     ("Clinic Communication", "I found out that the patient had an enlarged liver.", "Zjistila jsem, že pacient měl zvětšená játra.", "Na interně"),
+    ("Clinic Communication", "The patient was in a good mood and felt physically well.", "Pacient měl dobrou náladu, fyzicky se cítil také dobře.", "Na interně"),
+    ("Clinic Communication", "The patient couldn't hear well.", "Pacient špatně slyšel.", "Na interně"),
+    ("Clinic Communication", "What is your health condition? / What problems do you have?", "Jaký je váš zdravotní stav? / Jaké máte potíže?", "Na interně"),
+    ("Clinic Communication", "Can I examine you?", "Můžu vás vyšetřit?", "Na interně"),
+    ("Clinic Communication", "I will examine your breathing / lungs. I will palpate your abdomen.", "Vyšetřím vám dýchání / plíce. Prohmatám vám břicho.", "Na interně"),
 
     # =========================================================================
     # 5. ORGANS & EXAM METHODS

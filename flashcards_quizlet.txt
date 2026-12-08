@@ -170,6 +170,7 @@ I will check your feet now. / Can I examine your right ear?	Teď vám vyšetří
 Can I listen to your lungs? / Can I palpate your neck / left leg?	Můžu si poslechnout vaše plíce? / Můžu vám pohmatat krk / levou nohu?
 Do you have any questions for me? Do you feel well?	Máte na mě nějaké otázky? Cítíte se dobře? (Video script: End)
 Thank you very much for your cooperation. Goodbye.	Děkuji vám moc za ochotnou spolupráci. Na shledanou. (Video script: End)
+Does your belly hurt anywhere?	Bolí vás někde břicho? (Video script: Lying down)
 The cough stopped 2 days ago.	Kašel přestal před dvěma dny. (před + instrumental)
 Last year I fractured (broke) my right arm.	Loni jsem si zlomil/a pravou ruku.
 I noticed that there was mucus in the stools.	Všiml jsem si, že ve stolici byl hlen. (Všiml jsem si, že jsem měl ve stolici hlen.) (všimnout si + gen.)
@@ -216,6 +217,11 @@ You don't need to be afraid, everything is / will be fine.	Nemusíte mít strach
 I think it is nothing serious.	Myslím, že to není nic vážného.
 Mrs. Suchá, I hope you get well soon.	Paní Suchá, doufám, že se brzy uzdravíte.
 I found out that the patient had an enlarged liver.	Zjistila jsem, že pacient měl zvětšená játra. (Na interně)
+The patient was in a good mood and felt physically well.	Pacient měl dobrou náladu, fyzicky se cítil také dobře. (Na interně)
+The patient couldn't hear well.	Pacient špatně slyšel. (Na interně)
+What is your health condition? / What problems do you have?	Jaký je váš zdravotní stav? / Jaké máte potíže? (Na interně)
+Can I examine you?	Můžu vás vyšetřit? (Na interně)
+I will examine your breathing / lungs. I will palpate your abdomen.	Vyšetřím vám dýchání / plíce. Prohmatám vám břicho. (Na interně)
 Palpation (exam method using touch)	Pohmat (palpace) – vyšetřovací metoda, která používá hmat.
 Auscultation (listening to sounds of organs)	Poslech (auskultace) – posloucháme zvuky některých orgánů.
 Percussion (tapping on parts of the patient's body)	Poklep (perkuse) – klepeme na části těla pacienta.

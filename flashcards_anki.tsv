@@ -173,6 +173,7 @@ I will check your feet now. / Can I examine your right ear?	Teď vám vyšetří
 Can I listen to your lungs? / Can I palpate your neck / left leg?	Můžu si poslechnout vaše plíce? / Můžu vám pohmatat krk / levou nohu?	instructions
 Do you have any questions for me? Do you feel well?	Máte na mě nějaké otázky? Cítíte se dobře?<br><small><i>Video script: End</i></small>	instructions
 Thank you very much for your cooperation. Goodbye.	Děkuji vám moc za ochotnou spolupráci. Na shledanou.<br><small><i>Video script: End</i></small>	instructions
+Does your belly hurt anywhere?	Bolí vás někde břicho?<br><small><i>Video script: Lying down</i></small>	instructions
 The cough stopped 2 days ago.	Kašel přestal před dvěma dny.<br><small><i>před + instrumental</i></small>	patient_statements
 Last year I fractured (broke) my right arm.	Loni jsem si zlomil/a pravou ruku.	patient_statements
 I noticed that there was mucus in the stools.	Všiml jsem si, že ve stolici byl hlen. (Všiml jsem si, že jsem měl ve stolici hlen.)<br><small><i>všimnout si + gen.</i></small>	patient_statements
@@ -219,6 +220,11 @@ You don&#x27;t need to be afraid, everything is / will be fine.	Nemusíte mít s
 I think it is nothing serious.	Myslím, že to není nic vážného.	clinic_communication
 Mrs. Suchá, I hope you get well soon.	Paní Suchá, doufám, že se brzy uzdravíte.	clinic_communication
 I found out that the patient had an enlarged liver.	Zjistila jsem, že pacient měl zvětšená játra.<br><small><i>Na interně</i></small>	clinic_communication
+The patient was in a good mood and felt physically well.	Pacient měl dobrou náladu, fyzicky se cítil také dobře.<br><small><i>Na interně</i></small>	clinic_communication
+The patient couldn&#x27;t hear well.	Pacient špatně slyšel.<br><small><i>Na interně</i></small>	clinic_communication
+What is your health condition? / What problems do you have?	Jaký je váš zdravotní stav? / Jaké máte potíže?<br><small><i>Na interně</i></small>	clinic_communication
+Can I examine you?	Můžu vás vyšetřit?<br><small><i>Na interně</i></small>	clinic_communication
+I will examine your breathing / lungs. I will palpate your abdomen.	Vyšetřím vám dýchání / plíce. Prohmatám vám břicho.<br><small><i>Na interně</i></small>	clinic_communication
 Palpation (exam method using touch)	Pohmat (palpace) – vyšetřovací metoda, která používá hmat.	organs_exam
 Auscultation (listening to sounds of organs)	Poslech (auskultace) – posloucháme zvuky některých orgánů.	organs_exam
 Percussion (tapping on parts of the patient&#x27;s body)	Poklep (perkuse) – klepeme na části těla pacienta.	organs_exam
